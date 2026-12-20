@@ -135,3 +135,14 @@ If this tool saved you time, donations are appreciated:
 ## License
 
 [MIT](LICENSE) — © 2026 ViraBuilds
+
+
+## Screenshots (live demo renders)
+
+Desktop:
+
+![Form Photo & Signature Prep live demo, desktop](https://api.microlink.io?url=https%3A%2F%2Fvirabuilds.github.io%2Fform-photo-signature-prep%2F&screenshot=true&meta=false&embed=screenshot.url)
+
+Mobile (390px):
+
+![Form Photo & Signature Prep live demo, mobile 390px](https://api.microlink.io?url=https%3A%2F%2Fvirabuilds.github.io%2Fform-photo-signature-prep%2F&screenshot=true&meta=false&embed=screenshot.url&viewport.width=390&viewport.height=844)
