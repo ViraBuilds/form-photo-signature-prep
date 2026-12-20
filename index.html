@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Form Photo &amp; Signature Prep</title>
+  <meta name="description" content="Crop, resize and compress ID photos and signatures for online application forms — 100% in your browser, nothing is uploaded.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Form Photo &amp; Signature Prep</h1>
+    <p class="tagline">Get your photo and signature to the exact size your application form demands.</p>
+    <p class="privacy-badge" role="note">100% private — files never leave your browser. No upload, no account.</p>
+  </header>
+
+  <noscript>
+    <p class="noscript">This tool needs JavaScript — everything runs locally in your browser, so nothing works without it.</p>
+  </noscript>
+
+  <main>
+    <div class="tabs" role="tablist" aria-label="Choose what to prepare">
+      <button type="button" role="tab" id="tab-photo" aria-controls="panel-photo" aria-selected="true">
+        Photo (300&times;300)
+      </button>
+      <button type="button" role="tab" id="tab-signature" aria-controls="panel-signature" aria-selected="false" tabindex="-1">
+        Signature (300&times;80)
+      </button>
+    </div>
+
+    <section id="panel-photo" role="tabpanel" aria-labelledby="tab-photo"></section>
+    <section id="panel-signature" role="tabpanel" aria-labelledby="tab-signature" hidden></section>
+
+    <div class="both-actions">
+      <button type="button" id="download-both" class="btn btn-primary" disabled>Download both</button>
+      <p class="hint">Enabled once a photo and a signature have both been prepared.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Privacy:</strong> this page has no backend. Your images are processed entirely in your
+      browser with the canvas API — they are never uploaded, stored or sent anywhere.</p>
+    <p><strong>Remember:</strong> every form has its own rules. Always check the exact dimensions,
+      format and file-size limits required by the form you are submitting.</p>
+    <p>Demo: <a href="https://virabuilds.github.io/form-photo-signature-prep/">virabuilds.github.io/form-photo-signature-prep</a>
+      &middot; Code: <a href="https://github.com/ViraBuilds/form-photo-signature-prep">github.com/ViraBuilds/form-photo-signature-prep</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
